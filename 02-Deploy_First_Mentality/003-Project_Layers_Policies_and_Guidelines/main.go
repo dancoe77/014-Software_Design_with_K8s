@@ -9,7 +9,7 @@ func main() {
 	aa := "Deploy First Mentality"
 	ab := "Setup the staging and production environment on Day 1"
 	ac := "Build the local logging instance on Day 1"
-	ad := "When the setting up the staging environment it should like the production environment"
+	ad := "When setting up the staging environment it should like the production environment"
 	ae := "It's very important that staging env look like the production env not the dev env"
 	fmt.Println(aa)
 	fmt.Println(ab)
